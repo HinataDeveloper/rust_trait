@@ -1,5 +1,5 @@
 [package]
-name = "rut_trait"
+name = "rust_trait"
 version = "0.1.0"
 edition = "2024"
 rust-version = "1.102"
@@ -28,5 +28,5 @@ clone_on_ref_ptr = "warn"
 [dependencies]
 
 [[bin]]
-name = "rut-trait"
+name = "rust-trait"
 path = "src/main.rs"

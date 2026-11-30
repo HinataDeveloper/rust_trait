@@ -2,9 +2,9 @@
 // Date: Mon Nov 30 2026
 // Educational and Practice Rust Programming Language Code
 
-// Project: Learning Trait in Rust Programming Lnaguage
+// Project: Learning Trait in Rust Programming Language
 // Goal: ...
-// Dependency: Depeand on the src/lib.rs
+// Dependency: Depend on the src/lib.rs
 
 // Kernel Version: 7.3.4-300.fc45.x86_64
 
